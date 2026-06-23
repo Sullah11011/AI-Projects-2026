@@ -1,0 +1,32 @@
+# Core
+anthropic
+numpy
+pandas
+requests
+
+# ML / data
+scikit-learn
+sentence-transformers
+
+# Generative / Hugging Face
+transformers
+diffusers
+torch
+soundfile
+mido
+
+# Vision / physical AI
+ultralytics
+opencv-python
+matplotlib
+
+# Integrations (optional per-notebook)
+PyGithub
+google-api-python-client
+google-auth-oauthlib
+praw
+pdfplumber
+arxiv
+graphviz
+faker
+gymnasium

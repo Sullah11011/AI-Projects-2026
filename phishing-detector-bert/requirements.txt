@@ -1,0 +1,8 @@
+scikit-learn>=1.3
+pandas>=2.0
+joblib>=1.3
+gradio>=4.0
+# optional BERT path (heavy):
+# transformers>=4.40
+# datasets>=2.18
+# torch>=2.0
